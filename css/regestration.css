@@ -1,0 +1,46 @@
+
+
+/* page background*/
+body {
+    background-color: rgb(118, 118, 231);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+
+/* Form container */
+.Regestration {
+    width: 400px;
+    margin: 50px auto;
+}
+/*:horizontal row*/
+.row {
+    display: flex;
+    gap: 10;
+    margin-bottom: 15px;
+    
+}
+/*Each field*/
+.form_group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    margin-bottom: 15px;
+    margin-right: 20px;
+}
+/*center button*/
+.button_container {
+    text-align: center;
+}
+
+/* Input styling*/
+input {
+    padding: 8px;
+    margin-top: 5px;
+}
+/*Button style*/
+button {
+    padding: 8px;
+    cursor: pointer;
+}
+
+
